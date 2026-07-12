@@ -1,3 +1,6 @@
+//sudo ./build/pktdist_rss -l 0,1,2,3,4 -n 4 --socket-mem=2048,0 -- -p 0 -w 4
+//sudo ./build/pktdist_rss -l 24,25,26,27,28 -n 4 --socket-mem=0,2048 -- -p 0 -w 4
+//sudo ./build/pktdist_rss -l 0,24,25,26,27 -n 4 --socket-mem=2048,2048 -- -p 0 -w 4
 /*
  * Multi-Core Packet Distributor -- Hardware RSS variant
  * ------------------------------------------------------
